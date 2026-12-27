@@ -1,0 +1,19 @@
+{
+  "name": "WASHINGTON CAR WASH",
+  "short_name": "WASHINGTON",
+  "description": "WASHINGTON CAR WASH \u2014 Car Wash Management System",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#030914",
+  "theme_color": "#030914",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
